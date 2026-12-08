@@ -454,7 +454,7 @@
     </xsl:variable>
     
     <xsl:variable name="stMes5032" as="xs:string">
-        <xsl:text>[imageUri 5032F] "%image-url" entry does not found in .job.xml．URL=%url</xsl:text>
+        <xsl:text>[imageUri 5032F] "%href" entry does not found in .job.xml. URL=%url</xsl:text>
     </xsl:variable>
 
     <xsl:variable name="stMes5034" as="xs:string">

@@ -223,10 +223,10 @@
                         <xsl:sequence select="$imageUri"/>
                     </xsl:when>
                     <xsl:otherwise>
-                        <xsl:call-template name="errorExit">
-                            <xsl:with-param name="prmMes" select="ahf:replace($stMes5032,('%image-url','%url'),($imageUri, $pJobXmlUrl))"/>
+                        <xsl:call-template name="errorContinue">
+                            <xsl:with-param name="prmMes" select="ahf:replace($stMes5032,('%href','%url'),($imageRef, $pJobXmlUrl))"/>
                         </xsl:call-template>
-                        <xsl:sequence select="''"/>
+                        <xsl:sequence select="$imageRef"/>
                     </xsl:otherwise>
                 </xsl:choose>
             </xsl:when>

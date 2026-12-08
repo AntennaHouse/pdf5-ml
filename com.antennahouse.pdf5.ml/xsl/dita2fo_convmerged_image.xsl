@@ -45,9 +45,11 @@
                             <xsl:attribute name="href" select="$imageUri"/>
                         </xsl:when>
                         <xsl:otherwise>
-                            <xsl:call-template name="errorExit">
-                                <xsl:with-param name="prmMes" select="ahf:replace($stMes5032,('%image-url','%url'),($imageUri, $pJobXmlUrl))"/>
+                            <xsl:call-template name="errorContinueWithFileInfo">
+                                <xsl:with-param name="prmMes" select="ahf:replace($stMes5032,('%href','%url'),($href, $pJobXmlUrl))"/>
+                                <xsl:with-param name="prmElem" select="$image"/>
                             </xsl:call-template>
+                            <xsl:copy-of select="@href"/>
                         </xsl:otherwise>
                     </xsl:choose>
                 </xsl:otherwise>
